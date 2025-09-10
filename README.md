@@ -15,7 +15,7 @@ Git
 
 Clona el repositorio:
 
-git clone https://github.com/tu-usuario/eventos.git
+git clone https://github.com/iam127/eventos.git
 cd eventos
 
 
